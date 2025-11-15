@@ -1,0 +1,13 @@
+local u = game:GetService("UserInputService")
+local p = game:GetService("Players").LocalPlayer
+local on = false
+
+u.InputBegan:Connect(function(i,g)
+    if g then return end
+    if i.KeyCode == Enum.KeyCode.T then
+        on = not on
+        if on then
+            p:Kick("You have been kicked by big daddy aqqua ")
+        end
+    end
+end)
